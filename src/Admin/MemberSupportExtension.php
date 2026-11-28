@@ -1,11 +1,11 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Admin;
+namespace BradTipper\ServiceDesk\Admin;
 
 use BradTipper\RestfulFramework\Auth\ApiMemberExtension;
-use BradTipper\RestfulFramework\Model\ContactSubmission;
-use BradTipper\RestfulFramework\Model\FeedbackSubmission;
-use BradTipper\RestfulFramework\Model\Ticket;
+use BradTipper\ServiceDesk\Model\ContactSubmission;
+use BradTipper\ServiceDesk\Model\FeedbackSubmission;
+use BradTipper\ServiceDesk\Model\Ticket;
 use SilverStripe\Core\Extension;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\GridField\GridField;

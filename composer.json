@@ -2,19 +2,19 @@
     "name": "bradtipper/silverstripe-service-desk",
     "description": "Support tickets, contact and feedback endpoints, CMS admin and a public support portal for silverstripe-restful-framework apps",
     "type": "silverstripe-vendormodule",
-    "license": "proprietary",
+    "license": "BSD-3-Clause",
     "keywords": ["silverstripe", "support", "tickets", "service desk"],
     "require": {
         "php": "^8.3",
-        "bradtipper/silverstripe-restful-framework": "^0.2"
+        "bradtipper/silverstripe-restful-framework": "^0.3"
     },
     "autoload": {
         "psr-4": {
-            "BradTipper\\RestfulFramework\\Account\\": "src/Account/",
-            "BradTipper\\RestfulFramework\\Admin\\": "src/Admin/",
-            "BradTipper\\RestfulFramework\\Model\\": "src/Model/",
-            "BradTipper\\RestfulFramework\\Portal\\": "src/Portal/",
-            "BradTipper\\RestfulFramework\\Support\\": "src/Support/"
+            "BradTipper\\ServiceDesk\\Account\\": "src/Account/",
+            "BradTipper\\ServiceDesk\\Admin\\": "src/Admin/",
+            "BradTipper\\ServiceDesk\\Model\\": "src/Model/",
+            "BradTipper\\ServiceDesk\\Portal\\": "src/Portal/",
+            "BradTipper\\ServiceDesk\\Support\\": "src/Support/"
         }
     },
     "minimum-stability": "dev",

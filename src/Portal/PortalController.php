@@ -1,6 +1,6 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Portal;
+namespace BradTipper\ServiceDesk\Portal;
 
 use BradTipper\RestfulFramework\AppConfig;
 use SilverStripe\Control\Controller;

@@ -1,6 +1,6 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Model;
+namespace BradTipper\ServiceDesk\Model;
 
 use SilverStripe\ORM\DataObject;
 use SilverStripe\Security\Member;

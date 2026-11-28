@@ -1,9 +1,9 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Model;
+namespace BradTipper\ServiceDesk\Model;
 
 use BradTipper\RestfulFramework\Auth\ApiMemberExtension;
-use BradTipper\RestfulFramework\Support\TicketNotifications;
+use BradTipper\ServiceDesk\Support\TicketNotifications;
 use SilverStripe\Forms\DropdownField;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\GridField\GridField;

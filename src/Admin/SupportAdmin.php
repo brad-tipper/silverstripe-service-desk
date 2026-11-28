@@ -1,9 +1,9 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Admin;
+namespace BradTipper\ServiceDesk\Admin;
 
-use BradTipper\RestfulFramework\Model\ContactSubmission;
-use BradTipper\RestfulFramework\Model\FeedbackSubmission;
+use BradTipper\ServiceDesk\Model\ContactSubmission;
+use BradTipper\ServiceDesk\Model\FeedbackSubmission;
 use SilverStripe\Admin\ModelAdmin;
 
 /** Things people send in: contact messages and feedback. Other modules can add their own models to managed_models. */

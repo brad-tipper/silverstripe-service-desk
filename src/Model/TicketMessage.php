@@ -1,10 +1,10 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Model;
+namespace BradTipper\ServiceDesk\Model;
 
 use Ramsey\Uuid\Uuid;
 use BradTipper\RestfulFramework\Auth\ApiMemberExtension;
-use BradTipper\RestfulFramework\Support\TicketNotifications;
+use BradTipper\ServiceDesk\Support\TicketNotifications;
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\ReadonlyField;

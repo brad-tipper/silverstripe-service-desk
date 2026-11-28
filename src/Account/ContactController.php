@@ -1,12 +1,12 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Account;
+namespace BradTipper\ServiceDesk\Account;
 
 use BradTipper\RestfulFramework\Api\ApiController;
 use BradTipper\RestfulFramework\Api\ApiException;
 use BradTipper\RestfulFramework\Api\Input;
-use BradTipper\RestfulFramework\Model\ContactSubmission;
-use BradTipper\RestfulFramework\OpenApi\Spec;
+use BradTipper\ServiceDesk\Model\ContactSubmission;
+use BradTipper\OpenApiExport\Spec;
 use BradTipper\RestfulFramework\Support\Turnstile;
 use SilverStripe\Control\HTTPRequest;
 use SilverStripe\Control\HTTPResponse;

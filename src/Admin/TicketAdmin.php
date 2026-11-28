@@ -1,8 +1,8 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Admin;
+namespace BradTipper\ServiceDesk\Admin;
 
-use BradTipper\RestfulFramework\Model\Ticket;
+use BradTipper\ServiceDesk\Model\Ticket;
 use SilverStripe\Admin\ModelAdmin;
 
 /**
