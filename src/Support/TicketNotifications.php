@@ -1,10 +1,13 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Support;
+namespace BradTipper\ServiceDesk\Support;
 
 use BradTipper\RestfulFramework\AppConfig;
-use BradTipper\RestfulFramework\Model\Ticket;
-use BradTipper\RestfulFramework\Model\TicketMessage;
+use BradTipper\RestfulFramework\Support\EmailTemplate;
+use BradTipper\RestfulFramework\Support\Mailer;
+use BradTipper\RestfulFramework\Support\Notifications;
+use BradTipper\ServiceDesk\Model\Ticket;
+use BradTipper\ServiceDesk\Model\TicketMessage;
 use SilverStripe\Security\Member;
 
 /** The emails around support tickets. Each one is queued and none of them throws. */
@@ -71,7 +74,7 @@ final class TicketNotifications
             Mailer::notify($support, $subject, [
                 'heading' => $subject,
                 'paragraphs' => array_merge(["From {$member->Email} (user {$member->ID}), status {$ticket->getStatusLabel()}."], self::paragraphs($body)),
-                'button' => ['label' => 'Open in admin', 'url' => rtrim((string) AppConfig::get('public_url'), '/') . "/admin/tickets/BradTipper-RestfulFramework-Model-Ticket/EditForm/field/BradTipper-RestfulFramework-Model-Ticket/item/{$ticket->ID}/edit"],
+                'button' => ['label' => 'Open in admin', 'url' => rtrim((string) AppConfig::get('public_url'), '/') . "/admin/tickets/BradTipper-ServiceDesk-Model-Ticket/EditForm/field/BradTipper-ServiceDesk-Model-Ticket/item/{$ticket->ID}/edit"],
             ]);
         } catch (\Throwable $e) {
             // Never fail the caller over a notification.

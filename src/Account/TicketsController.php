@@ -1,14 +1,14 @@
 <?php
 
-namespace BradTipper\RestfulFramework\Account;
+namespace BradTipper\ServiceDesk\Account;
 
 use BradTipper\RestfulFramework\Api\ApiController;
 use BradTipper\RestfulFramework\Api\ApiException;
 use BradTipper\RestfulFramework\Api\Input;
-use BradTipper\RestfulFramework\Model\Ticket;
-use BradTipper\RestfulFramework\Model\TicketMessage;
-use BradTipper\RestfulFramework\OpenApi\Spec;
-use BradTipper\RestfulFramework\Support\TicketNotifications;
+use BradTipper\ServiceDesk\Model\Ticket;
+use BradTipper\ServiceDesk\Model\TicketMessage;
+use BradTipper\OpenApiExport\Spec;
+use BradTipper\ServiceDesk\Support\TicketNotifications;
 use SilverStripe\Control\HTTPRequest;
 use SilverStripe\Control\HTTPResponse;
 use SilverStripe\Security\Member;

@@ -4,15 +4,15 @@ After: '#restful-framework-routes'
 ---
 SilverStripe\Control\Director:
   rules:
-    'portal//$Action': BradTipper\RestfulFramework\Portal\PortalController
-    'api/v1/contact': BradTipper\RestfulFramework\Account\ContactController
-    'api/v1/feedback': BradTipper\RestfulFramework\Account\FeedbackController
-    'api/v1/tickets//$Action/$ID': BradTipper\RestfulFramework\Account\TicketsController
+    'portal//$Action': BradTipper\ServiceDesk\Portal\PortalController
+    'api/v1/contact': BradTipper\ServiceDesk\Account\ContactController
+    'api/v1/feedback': BradTipper\ServiceDesk\Account\FeedbackController
+    'api/v1/tickets//$Action/$ID': BradTipper\ServiceDesk\Account\TicketsController
 
-BradTipper\RestfulFramework\Model\Ticket:
+BradTipper\ServiceDesk\Model\Ticket:
   extensions:
     - BradTipper\RestfulFramework\Sync\SyncedExtension
 
 SilverStripe\Security\Member:
   extensions:
-    - BradTipper\RestfulFramework\Admin\MemberSupportExtension
+    - BradTipper\ServiceDesk\Admin\MemberSupportExtension
