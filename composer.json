@@ -6,7 +6,7 @@
     "keywords": ["silverstripe", "support", "tickets", "service desk"],
     "require": {
         "php": "^8.3",
-        "bradtipper/silverstripe-restful-framework": "^0.3"
+        "bradtipper/silverstripe-restful-framework": "^0.3.2"
     },
     "autoload": {
         "psr-4": {
