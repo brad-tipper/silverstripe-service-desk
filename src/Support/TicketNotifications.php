@@ -3,6 +3,7 @@
 namespace BradTipper\ServiceDesk\Support;
 
 use BradTipper\RestfulFramework\AppConfig;
+use BradTipper\RestfulFramework\Notify\Notifier;
 use BradTipper\RestfulFramework\Support\EmailTemplate;
 use BradTipper\RestfulFramework\Support\Mailer;
 use BradTipper\RestfulFramework\Support\Notifications;
@@ -10,7 +11,7 @@ use BradTipper\ServiceDesk\Model\Ticket;
 use BradTipper\ServiceDesk\Model\TicketMessage;
 use SilverStripe\Security\Member;
 
-/** The emails around support tickets. Each one is queued and none of them throws. */
+/** What goes out about support tickets: emails, plus in-app and push notifications. None of them throws. */
 final class TicketNotifications
 {
     /** The reporter is told their ticket arrived, and the team is told there is something to read. */
@@ -43,6 +44,13 @@ final class TicketNotifications
             'footnote' => 'Open the ticket in the app to reply.',
             'button' => ['label' => 'View and reply', 'url' => self::ticketUrl($ticket)],
         ]);
+        Notifier::send(
+            $member,
+            'ticket_reply',
+            "Reply to your {$ticket->getTypeLabel()} (#{$ticket->ID})",
+            (string) $message->Body,
+            self::ticketPath($ticket),
+        );
     }
 
     /** The team moved the ticket along. Moving it back to open says nothing. */
@@ -62,6 +70,13 @@ final class TicketNotifications
             'paragraphs' => [$ticket->Title, $says[$ticket->Status]],
             'button' => ['label' => 'View your ticket', 'url' => self::ticketUrl($ticket)],
         ]);
+        Notifier::send(
+            $member,
+            'ticket_status',
+            "#{$ticket->ID} is now {$ticket->getStatusLabel()}",
+            "{$ticket->Title}. {$says[$ticket->Status]}",
+            self::ticketPath($ticket),
+        );
     }
 
     private static function toSupport(Member $member, Ticket $ticket, string $subject, string $body): void
@@ -90,6 +105,11 @@ final class TicketNotifications
 
     private static function ticketUrl(Ticket $ticket): string
     {
-        return Notifications::webUrl(rtrim((string) AppConfig::get('tickets_path'), '/') . '/' . $ticket->UUID);
+        return Notifications::webUrl(self::ticketPath($ticket));
+    }
+
+    private static function ticketPath(Ticket $ticket): string
+    {
+        return rtrim((string) AppConfig::get('tickets_path'), '/') . '/' . $ticket->UUID;
     }
 }

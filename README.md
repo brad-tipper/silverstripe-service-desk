@@ -20,7 +20,7 @@ Run `dev/build?flush=1` afterwards.
 
 ### CMS
 
-- Tickets: status (open, in progress, planned, resolved, closed), priority, and internal or public notes. A public reply emails the user, and so does a status change.
+- Tickets: status (open, in progress, planned, resolved, closed), priority, and internal or public notes. A public reply emails the user and sends them an in-app and push notification, and so does a status change.
 - Support: contact messages and feedback.
 - Each user shows their feedback, contact messages and (in the account data export) their tickets.
 
