@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-service-desk
 
 A small customer service desk for apps built on `silverstripe-restful-framework`: tickets, contact and feedback endpoints, a CMS admin to answer them, and a public portal.
